@@ -1,0 +1,8 @@
+{
+  "extraPaths": [
+    "C:/Users/brije/AppData/Local/Programs/Python/Python314/lib/site-packages",
+    "./app"
+  ],
+  "pythonVersion": "3.14",
+  "typeCheckingMode": "basic"
+}
